@@ -15,3 +15,5 @@ Pokemon_memory-Game
 1. **Clone this repo**
    ```bash
    git clone https://github.com/YOUR_USERNAME/pokemon-memory-cards.git
+
+<img width="812" height="502" alt="Screenshot 2025-09-02 030542" src="https://github.com/user-attachments/assets/58759302-823c-4500-8d6b-8445f1ab670c" />
